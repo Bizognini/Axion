@@ -1,0 +1,828 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+    font-family: "HelveticaNeueCyr";
+    src: url("fonte/helveticaneuecyr_roman.otf") format("opentype");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "HelveticaNeueCyr";
+    src: url("fonte/helveticaneuecyr_black.otf") format("opentype");
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: "HelveticaNeueCyr";
+    src: url("fonte/helveticaneuecyr_thin.otf") format("opentype");
+    font-weight: 100;
+}
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.containerPai{
+    background: linear-gradient(271deg, #FFF 0.62%, #C4D0DC 99.32%);
+    font-family: "HelveticaNeueCyr";
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 3vw 4vw 0 4vw;
+
+    .textoLogo{
+    display: flex;
+    align-items: center;
+    width: 10%;
+
+    h2{
+        font-size: 1.4vw;
+        font-weight: 400;
+        text-align: center;
+        font-family: "Poppins";
+        }  
+    }
+
+    .menuHeader{
+        width: 100%;
+        display: flex;
+        width: 75%;
+
+        ul{
+            width: 100%;
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5vw;
+            font-size: 1.3vw;
+            cursor: pointer;
+            font-family: "Poppins";
+        }
+    }
+
+    button{
+        width: 18%;
+        font-family: "Poppins" ;
+        font-size: 1.3vw;
+        padding: 16px 32px;
+        border: none;
+        outline: none;
+        border-radius: 56px;
+        background: #212121;
+        color: rgba(255, 255, 255, 1);
+        letter-spacing: 2px;
+        cursor: pointer;
+    }
+
+
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: space-between;
+    margin: 0 6vw 3vw 6vw;
+    overflow: visible;
+
+    h3{
+        position: absolute;
+        top: 10.5%;       
+        left: 50%;
+        font-family: "HelveticaNeueCyr" sans-serif;
+        transform: translateX(-50%);
+        font-size: 19vw;     
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: #212121;
+        mix-blend-mode: color-burn;
+        white-space: nowrap;
+        z-index: 0;         
+        pointer-events: none;
+        letter-spacing: 3vw;
+    }
+
+    .esquerda{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 8vw;
+        margin-bottom: 12vw;
+        width: 48%;
+        z-index: 1;
+        
+        h1{
+        color: #000;
+        font-family: "poppins";
+        font-size: 3vw;
+        font-style: normal;
+        font-weight: 400; 
+        letter-spacing: 10px;
+        margin-bottom: 1.5vw;
+        }
+
+        p{
+            font-size: 1.9vw;
+            letter-spacing: 4px;
+            margin-bottom: 2.5vw;
+            font-family: "poppins";
+        }
+
+        button{
+        width: 60%;    
+        border: none;
+        outline: none;
+        background-color: #212121;
+        color: white;
+        padding: 12px 24px;
+        font-family: "poppins";
+        font-size: 1.2vw;
+        font-weight: 400;
+        letter-spacing: 4px;
+        border-radius: 56px;
+        cursor: pointer;
+        }
+        
+        
+    }
+
+    .direita{
+    width: 35%;
+    position: relative;
+    min-height: 1px;
+    z-index: 1;
+
+        img{
+        position: absolute;
+        width: 65%;
+        left: 30%;
+        transform: translate(-60%, -41%); /* mexe só aqui */
+        object-fit: contain;   
+
+
+        }
+    }
+  
+}
+
+.sobreNos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 100vh;
+    padding: 0 6vw;
+    margin-top: 6vw;
+
+
+    .esquerdaNos, .direitaNos{
+        width: 50%;
+    }
+
+    .esquerdaNos{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        h3{
+        color: #000;
+        font-family: "poppins";
+        font-size: 3vw;
+        font-style: normal;
+        font-weight: 400; 
+        letter-spacing: 10px;
+        margin-bottom: 1.5vw;
+        }
+
+        p{
+            font-size: 1.5vw;
+            letter-spacing: .3vw;
+            margin-bottom: 2.5vw;
+            font-family: "poppins";
+        }
+
+        button{
+        border: none;
+        outline: none;
+        width: 73%;
+        background-color: #212121;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px;
+        font-family: "poppins";
+        font-size: 1.2vw;
+        font-weight: 400;
+        letter-spacing: 4px;
+        border-radius: 56px;
+        cursor: pointer;
+        }
+
+    }
+
+    .direitaNos{
+        width: 25vw;
+        height: 80vh;
+        background-image: url(imagens/mesa_cirurgia.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        border-radius: 12px;
+        position: relative;
+        z-index: 2;
+
+        button{
+        border: none;
+        outline: none;
+        width: 3.5vw;
+        height: 8vh;
+        background-color: #212121;
+        border-radius: 100px;
+        position: relative;
+        left: 22px;
+        cursor: pointer;
+
+        img{
+            width: 1.8vw;
+            height: auto;
+        }
+        }
+
+    }
+
+    .quadradoNos{
+        width: 25vw;
+        height: 80vh;
+        border: 2px solid black;
+        border-radius: 12px;
+        position: absolute;
+        display: flex;
+        left: 66%;
+        transform: translateY(-5%);
+    }
+}
+
+.servicos{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    width: 100%;
+    height: 180vh;
+    padding: 0 6vw;
+
+    .textoServicos{
+        width: 70%;
+
+        h3{
+            font-size: 3.8vw;
+            text-align: center;
+            font-weight: 400;
+            letter-spacing: 1.3vw;
+            color: #212121;
+            margin-bottom: 1.5vw;
+        }
+
+        .linhaServicos{
+            width: 100%;
+            height: .3vw;
+            background-color: #212121;
+            margin-bottom: 5vw;
+        }
+    }
+
+    .servicosDentes{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+
+
+        .tratamentosUm{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80%;
+            margin: 0 3vw;
+            gap: 1.5vw;
+
+            .clareamento{
+                width: 60%;
+                height: 65vh;
+                background-color: #212121;
+                color: #ffffffe8;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: start;
+                border-radius: 8px;
+                padding: .6vw;
+                
+                
+                .clareamentoImg{
+                    background-image: url(imagens/clareamento.png);
+                    width: 98%;
+                    height: 35vh;
+                    border-radius: 8px 8px 2px 2px;
+                    background-position: center;
+                    background-size: cover;
+                    display: flex;
+                    padding-bottom:30px ;
+
+                    
+                }
+
+
+                h4{
+                    font-family: "Poppins";
+                    font-size: 1.5vw;
+                    font-weight: 400;
+                    letter-spacing: .4vw;
+                    padding-bottom: .1vw;
+                    padding-top: 1.5vw;
+                }
+
+                p{
+                    text-align: center;
+                    font-family: "Poppins";
+                    font-size: 1.2vw;
+                    font-weight: 200;
+                }
+            }
+
+            .resina{
+                width: 60%;
+                height: 65vh;
+                background-color: #212121;
+                color: #ffffffe8;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: start;
+                border-radius: 8px;
+                padding: .6vw;
+                
+                
+                .resinaImg{
+                    background-image: url(imagens/resina.png);
+                    width: 98%;
+                    height: 35vh;
+                    border-radius: 8px 8px 2px 2px;
+                    background-position: center;
+                    background-size: cover;
+                    display: flex;
+                    padding-bottom:30px ;
+
+                    
+                }
+
+
+                h4{
+                    font-family: "Poppins";
+                    font-size: 1.5vw;
+                    font-weight: 400;
+                    letter-spacing: .4vw;
+                    padding-bottom: .1vw;
+                    padding-top: 1.5vw;
+                }
+
+                p{
+                    text-align: center;
+                    font-family: "Poppins";
+                    font-size: 1.2vw;
+                    font-weight: 200;
+                }
+            }
+        }
+
+
+        .tratamentosDois{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80%;
+            margin: 0 3vw;
+            margin-top: 1.5vw;
+            gap: 1.5vw;
+
+            .facetas{
+                width: 60%;
+                height: 65vh;
+                background-color: #212121;
+                color: #ffffffe8;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: start;
+                border-radius: 8px;
+                padding: .6vw;
+                
+                
+                .facetasImg{
+                    background-image: url(imagens/facetas.png);
+                    width: 98%;
+                    height: 35vh;
+                    border-radius: 8px 8px 2px 2px;
+                    background-position: center;
+                    background-size: cover;
+                    display: flex;
+                    padding-bottom:30px ;
+
+                    
+                }
+
+
+                h4{
+                    font-family: "Poppins";
+                    font-size: 1.5vw;
+                    font-weight: 400;
+                    letter-spacing: .4vw;
+                    padding-bottom: .1vw;
+                    padding-top: 1.5vw;
+                }
+
+                p{
+                    text-align: center;
+                    font-family: "Poppins";
+                    font-size: 1.2vw;
+                    font-weight: 200;
+                }
+            }
+
+            .implante{
+                width: 60%;
+                height: 65vh;
+                background-color: #212121;
+                color: #ffffffe8;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: start;
+                border-radius: 8px;
+                padding: .6vw;
+                
+                
+                .implanteImg{
+                    background-image: url(imagens/implante.png);
+                    width: 98%;
+                    height: 35vh;
+                    border-radius: 8px 8px 2px 2px;
+                    background-position: center;
+                    background-size: cover;
+                    display: flex;
+                    padding-bottom:30px ;
+
+                    
+                }
+
+
+                h4{
+                    font-family: "Poppins";
+                    font-size: 1.5vw;
+                    font-weight: 400;
+                    letter-spacing: .4vw;
+                    padding-bottom: .1vw;
+                    padding-top: 1.5vw;
+                }
+
+                p{
+                    text-align: center;
+                    font-family: "Poppins";
+                    font-size: 1.2vw;
+                    font-weight: 200;
+                }
+            }
+        }
+    }
+}
+
+.resultados{
+    width: 100%;
+    height: 240vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(218deg, #212121 3.05%, #333131 102.99%);
+
+    .textoResultado{
+        width: 70%;
+
+        h3{
+            font-size: 3.8vw;
+            text-align: center;
+            font-weight: 400;
+            letter-spacing: 1.3vw;
+            color: #FFF;
+            margin-bottom: 1.5vw;
+            margin-top: 3vw;
+        } 
+        
+        .linhaResultado{
+            width: 100%;
+            height: .3vw;
+            background-color: #FFF;
+            margin-bottom: 5vw;
+        }
+    }
+
+    .conteudoResultado{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #FFF;
+        padding: 0 6vw;
+
+
+        .esquerdaResultado{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            width: 50%;
+
+            h4{
+                font-family: "Poppins";
+                font-weight: 500;
+                font-size: 2.5vw;
+                letter-spacing: .5vw;
+                margin-bottom: 1.5vw;
+            }
+            
+            p{
+                font-family: "Poppins";
+                font-size: 1.3vw;
+                letter-spacing: .3vw;
+                margin-bottom: 1vw;
+            }
+
+            button{
+                border: none;
+                outline: none;
+                width: 73%;
+                background: linear-gradient(272deg, #EAEFF5 4.41%, #FFF 78.7%);
+                color: #212121;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 12px;
+                font-family: "poppins";
+                font-size: 1.2vw;
+                font-weight: 400;
+                letter-spacing: 4px;
+                border-radius: 56px;
+                margin-top: 2vw;
+                margin-bottom: 3vw;
+                cursor: pointer;
+            }
+
+            img{
+                transform: translate(-10%, 0% );
+                width: 85%;
+            }
+        }
+
+        .direitaResultado{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: -18vw;
+
+            img{
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              flex-direction: column;
+              margin-bottom: 3vw;
+              border-radius: 200px;
+            }
+            
+            .proximo{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            h4{
+                font-family: "Poppins";
+                font-size: 2vw;
+                font-weight: 400;
+                letter-spacing: .5vw;
+                margin-top: 2vw;
+            }
+            button{
+                                border: none;
+                outline: none;
+                width: 73%;
+                background: linear-gradient(272deg, #EAEFF5 4.41%, #FFF 78.7%);
+                color: #212121;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 12px;
+                font-family: "poppins";
+                font-size: 1.2vw;
+                font-weight: 400;
+                letter-spacing: 4px;
+                border-radius: 56px;
+                margin-top: 1vw;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+footer{
+    width: 100%;
+    height: 100vh;
+    margin-top: 3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 6vw;
+
+    .textoFooter{
+        width: 70%;
+
+        h3{
+            font-size: 3.8vw;
+            text-align: center;
+            font-weight: 400;
+            letter-spacing: 1.3vw;
+            color: #212121;
+            margin-bottom: 1.5vw;
+            margin-top: 3vw;
+            background: radial-gradient(149.83% 290.62% at 50.06% 130%, #212121 0%, rgba(102, 102, 102, 0.20) 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .linhaFooter{
+            width: 100%;
+            height: .3vw;
+            background-color: #212121;
+            margin-bottom: 5vw;
+        }
+    }
+
+    .conteudoFooter{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+
+        .logoFooter{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 30%;
+            gap: 2vw;
+
+            img{
+                width: 50%;
+            }
+
+            h2{
+                font-family: "Poppins";
+                font-size: 2.3vw;
+                letter-spacing: .4vw;
+                text-align: center;
+                font-weight: 300;
+            }
+        }
+
+        .contato{
+            display: flex;
+            flex-direction: column;
+            width: 20%;
+
+            h4{
+                font-size: 2vw;
+                letter-spacing: .5vw;
+                font-weight: 500;
+                margin-bottom: 2vw;
+            }
+
+            ul{
+                list-style: none;
+
+                li{
+                    font-family: "Poppins";
+                }
+
+                .telefone{
+                    display: flex;
+                    gap: 1vw;
+                    margin-bottom: 1.2vw;
+                    align-items: center;
+                }
+
+                .whats{
+                    display: flex;
+                    gap: 1vw;
+                    align-items: center;
+                    margin-bottom: 1.2vw;
+                }
+
+                .endereco{
+                    display: flex;
+                    gap: 1vw;
+                    align-items: center;
+                    margin-bottom: 1.2vw;
+                }
+
+                .horario{
+                    display: flex;
+                    gap: 1vw;
+                    align-items: center;
+                    margin-bottom: 1vw;
+
+                    .textoHorario{
+                        display: flex;
+                        flex-direction: column;
+                    }
+                }
+            }
+        }
+
+        .redes{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 30%;
+
+            h4{
+                font-size: 2vw;
+                letter-spacing: .5vw;
+                font-weight: 500;
+                margin-bottom: 2vw;
+            }
+
+            .redesSociais{
+                display: flex;
+                gap: 3vw;
+
+
+                .face{
+                    width: 5vw;
+                    height: 10vh;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 8px;
+                    background-color: #212121;
+                }
+
+                .insta{
+                    width: 5vw;
+                    height: 10vh;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 8px;
+                    background-color: #212121;
+                }
+
+                .youtube{
+                    width: 5vw;
+                    height: 10vh;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 8px;
+                    background-color: #212121;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+

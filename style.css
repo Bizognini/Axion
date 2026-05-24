@@ -1,0 +1,733 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Clash";
+  src: url(fonts/ClashDisplay-Bold.otf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Clash";
+  src: url(fonts/ClashDisplay-Medium.otf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Clash";
+  src: url(fonts/ClashDisplay-Regular.otf);
+  font-weight: 400;
+}
+
+body {
+  background-color: black;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: "Inter";
+}
+body,
+html {
+  overflow-x: hidden;
+}
+
+section,
+footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  font-size: 3.5vw;
+  font-weight: 400;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+
+  video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+h1,
+h2 {
+  font-family: "Clash";
+}
+
+.botoes a {
+  text-decoration: none;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.9);
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 8px 8px 8px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 40px;
+}
+
+.botoes {
+  display: flex;
+  gap: 32px;
+}
+
+.botoes .botaosecundario {
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(0, 0, 0, 0.9);
+}
+
+header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 2vw 3vw;
+  position: fixed;
+  z-index: 99;
+
+  h1 {
+    font-weight: 500;
+    font-size: 1.8vw;
+  }
+}
+
+.transicao {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  .subtitulo {
+    position: relative;
+    width: 324px;
+    height: 50px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+    margin-bottom: 72px;
+
+    video {
+      position: absolute;
+      width: 100%;
+      top: 0;
+      z-index: -1;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 400;
+      z-index: 2;
+      mix-blend-mode: color-dodge;
+      color: rgb(204, 204, 204);
+    }
+  }
+
+  .conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0vw 10vw;
+
+    h2 {
+      font-size: 3.9vw;
+      text-align: center;
+      font-weight: 400;
+    }
+
+    p {
+      text-align: center;
+      width: 70%;
+      font-size: clamp(16px, 1.1vw, 1.1vw);
+      line-height: clamp(24px, 1.8vw, 1.8vw);
+      margin-top: 24px;
+      margin-bottom: 40px;
+    }
+  }
+}
+
+.subtitulo:after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.068);
+  position: absolute;
+  z-index: 1;
+}
+
+.retangulos {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  pointer-events: none;
+
+  div {
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    transform: translateY(-100%);
+  }
+}
+
+.solucoes {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4vw;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+
+  h2 {
+    text-align: justify;
+    font-family: "Inter";
+    font-size: 4.6vw;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+  }
+}
+
+.projetosRecentes {
+  margin-top: -2px;
+  justify-content: center;
+  align-items: center;
+  z-index: 9;
+  background-color: black;
+  position: relative;
+
+  h2 {
+    font-size: 4vw;
+    margin-bottom: 20px;
+  }
+
+  p {
+    margin-bottom: 52px;
+  }
+
+  .projetos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .projetos a {
+    display: block;
+    overflow: hidden;
+  }
+}
+
+.transisao3D {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.diferencial {
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+
+  .divDiamante {
+    z-index: 2;
+  }
+
+  h2 {
+    font-size: 12vw;
+    position: absolute;
+  }
+}
+
+footer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  opacity: 0;
+  height: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+  padding: 5vw 4vw;
+
+  .bg {
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .esquerda {
+    margin-bottom: 40px;
+
+    h2 {
+      font-size: 7vw;
+    }
+  }
+
+  .direita {
+    width: 46%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+
+    h2 {
+      font-size: 3vw;
+      text-align: end;
+    }
+    p {
+      font-size: 16px;
+      letter-spacing: 1.3px;
+      text-align: end;
+      margin: 8px 0px 50px;
+    }
+  }
+}
+
+/* RESPONSSIVIDADE */
+
+
+
+@media (max-width: 1440px) {
+  .retangulos {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    pointer-events: none;
+
+    div {
+      background-color: rgb(0, 0, 0);
+      width: 100%;
+      height: 100%; /* <- isso aqui provavelmente tá faltando */
+      transform: translateY(-100%);
+    }
+  }
+
+  .hero {
+    .conteudo {
+      h2 {
+        width: 99%;
+        font-size: 4vw;
+      }
+      p {
+        font-size: 1.1vw;
+      }
+    }
+  }
+
+  .botoes a {
+    text-decoration: none;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.9);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px 10px 10px 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-radius: 40px;
+  }
+
+  .botoes {
+    display: flex;
+    gap: 38px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .retangulos {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    pointer-events: none;
+
+    div {
+      background-color: rgb(0, 0, 0);
+      width: 100%;
+      height: 100%; /* <- isso aqui provavelmente tá faltando */
+      transform: translateY(-100%);
+    }
+  }
+
+  .hero {
+  .conteudo {
+    h2 {
+      width: 99%;
+      font-size: 4vw;
+    }
+    p {
+      width: 95%;
+    }
+  }
+}
+
+.retangulos div {
+  border: 10px solid black;
+}
+
+.retangulos div:nth-child(n + 10) {
+  display: none;
+}
+
+.projetosRecentes .projetos {
+  align-items: center;
+}
+
+.projetosRecentes .projetos a {
+  width: 90%;
+}
+
+.projetosRecentes .projetos a img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+footer {
+  z-index: 10;
+  .botoes {
+    a {
+      font-size: 1.2vw;
+    }
+  }
+}
+
+footer .bg img {
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  object-fit: cover; /* isso é o que falta */
+}
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    .conteudo {
+      h2 {
+        width: 100%;
+        font-size: 4.1vw;
+      }
+      p {
+        width: 100%;
+        font-size: 12px;
+      }
+    }
+  }
+
+  .botoes a {
+    text-decoration: none;
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.9);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 6px 6px 6px 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-radius: 40px;
+  }
+
+  .hero {
+    .subtitulo {
+      position: relative;
+      width: 264px;
+      height: 50px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 40px;
+      margin-bottom: 52px;
+
+      video {
+        position: absolute;
+        width: 100%;
+        top: 0;
+        z-index: -1;
+      }
+
+      h3 {
+        font-size: 12px;
+        font-weight: 400;
+        z-index: 2;
+        mix-blend-mode: color-dodge;
+        color: rgb(204, 204, 204);
+      }
+    }
+  }
+
+  .retangulos div:nth-child(n + 10) {
+    display: none;
+  }
+
+  footer {
+    .botoes a {
+      text-decoration: none;
+      font-size: 13px;
+      color: rgba(0, 0, 0, 0.9);
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 6px 6px 6px 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-radius: 40px;
+    }
+    .botoes {
+      flex-direction: column;
+      align-items: end;
+      width: 57%;
+    }
+
+    .botoes .botaosecundario {
+      width: 95%;
+    }
+
+    .direita {
+      width: 50%;
+      h2 {
+        font-size: 3.3vw;
+        width: 100%;
+        margin-bottom: 32px;
+      }
+      p {
+        display: none;
+      }
+    }
+    footer .botoes a img {
+      margin-left: auto;
+    }
+  }
+}
+
+@media (max-width: 425px) {
+  header {
+    h1 {
+      font-size: 28px;
+    }
+  }
+
+  .hero {
+    align-items: center;
+    .subtitulo {
+      margin-bottom: 16px;
+      margin-top: 32px;
+    }
+
+    .conteudo {
+      align-items: start;
+
+      h2 {
+        width: 100%;
+        font-size: 16px;
+        display: none;
+      }
+      p {
+        width: 100%;
+        font-size: 16px;
+        text-align: start;
+      }
+    }
+  }
+
+  .botoes {
+    display: flex;
+    justify-content: start;
+    align-items: left;
+    flex-direction: column;
+    gap: 12px;
+    width: 60%;
+  }
+
+  .botoes .botaosecundario {
+    width: 95%;
+  }
+
+  .retangulos div:nth-child(n + 6) {
+    display: none;
+  }
+
+  .solucoes {
+    align-items: center;
+    h2 {
+      font-size: 18px;
+      text-align: center !important;
+      width: 100%;
+    }
+  }
+
+  .projetosRecentes {
+    h2 {
+      font-size: 6vw;
+    }
+
+    p {
+      text-align: center;
+    }
+  }
+
+  footer {
+    .esquerda {
+      display: none;
+    }
+
+    .direita {
+      width: 100%;
+      align-items: start;
+      h2 {
+        font-size: 9vw;
+        text-align: start;
+      }
+    }
+    .botoes {
+      display: flex;
+      justify-content: start;
+      align-items: start;
+      flex-direction: column;
+      gap: 12px;
+      width: 70%;
+      margin-bottom: 30px;
+    }
+
+    .botoes .botaosecundario {
+      width: 82%;
+    }
+
+    .botoes a {
+      text-decoration: none;
+      font-size: 16px;
+      color: rgba(0, 0, 0, 0.9);
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 8px 8px 8px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-radius: 40px;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .botoes {
+    display: flex;
+    justify-content: start;
+    align-items: left;
+    flex-direction: column;
+    gap: 12px;
+    width: 67%;
+  }
+
+  .botoes .botaosecundario {
+    width: 95%;
+  }
+
+  footer {
+    .botoes {
+      display: flex;
+      justify-content: start;
+      align-items: left;
+      flex-direction: column;
+      gap: 12px;
+      width: 69%;
+    }
+
+    .botoes .botaosecundario {
+      width: 95%;
+    }
+  }
+
+  .solucoes {
+    align-items: center;
+    justify-content: center;
+    h2 {
+      font-size: 16px;
+      text-align: center !important;
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 320px) {
+  .botoes {
+    display: flex;
+    justify-content: start;
+    align-items: left;
+    flex-direction: column;
+    gap: 12px;
+    width: 80%;
+  }
+
+  .botoes .botaosecundario {
+    width: 95%;
+  }
+
+  footer {
+    .botoes {
+      display: flex;
+      justify-content: start;
+      align-items: left;
+      flex-direction: column;
+      gap: 12px;
+      width: 84%;
+    }
+
+    .projetosRecentes h2 {
+      font-size: 40px;
+    }
+
+    .botoes .botaosecundario {
+      width: 91%;
+    }
+  }
+
+  .solucoes {
+    align-items: center;
+    justify-content: center;
+    h2 {
+      font-size: 15px;
+      text-align: start !important;
+      width: 100%;
+    }
+  }
+}
